@@ -58,7 +58,7 @@ The final repository should look like the project structure shown above.
 ## Company details used
 - Established: 2022
 - Registered: January 2026
-- CIPC registration number: 2026/083265/07
+- CIPC registration number: K2026/083265/07
 - SARS Registered
 - B-BBEE Compliant
 - Service areas: Pretoria, Johannesburg and surrounding areas
